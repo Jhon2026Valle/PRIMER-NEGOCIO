@@ -1,0 +1,147 @@
+:root {
+  --rojo: #8B0000;
+  --durazno: #FFD1B3;
+  --fondo: #fff4ee;
+  --texto: #2d2d2d;
+  --blanco: #ffffff;
+}
+
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  color: var(--texto);
+  background-image: url('https://muchomejorecuador.org.ec/wp-content/uploads/2024/04/337994487_1945172852487473_6893442822399593395_n.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* HEADER */
+header {
+  background-image: linear-gradient(to bottom, rgba(139,0,0,.85), rgba(0,0,0,.5)),
+  url('https://scontent.fuio26-1.fna.fbcdn.net/v/t39.30808-6/382237084_785465556916689_1994942245077699817_n.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 25px;
+  text-align: center;
+  color: white;
+}
+
+.logo {
+  width: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* NAV */
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  position: relative;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: var(--durazno);
+  left: 0;
+  bottom: -5px;
+  transition: .3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #8b0000cc, #00000080);
+}
+
+.hero-text {
+  text-align: center;
+  color: white;
+}
+
+/* BOTÓN */
+.btn {
+  background: var(--durazno);
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: var(--rojo);
+  font-weight: bold;
+  display: inline-block;
+  transition: all .4s ease;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 25px rgba(0,0,0,.4);
+}
+
+/* CONTENEDORES */
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 60px 0;
+  background: rgba(255,255,255,.92);
+  border-radius: 25px;
+  margin-top: 40px;
+}
+
+/* PRODUCTOS */
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.producto-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,.12);
+  transition: all .4s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-12px) scale(1.05);
+}
+
+.producto-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+  background: var(--rojo);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+/* ANIMACIONES BASE */
+.fade-in, .slide-up, .zoom {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
